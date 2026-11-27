@@ -1,0 +1,10 @@
+{
+  "name": "iutv-tizenbrew",
+  "version": "1.0.0",
+  "description": "TizenBrew launcher for an Internet Union TV wrapper page on the home LAN",
+  "packageType": "mods",
+  "appName": "Internet Union TV",
+  "websiteURL": "http://192.168.0.155:8090/?tb=1",
+  "main": "main.js",
+  "keys": ["MediaPlayPause", "MediaPlay", "MediaPause", "MediaStop", "ChannelUp", "ChannelDown"]
+}
